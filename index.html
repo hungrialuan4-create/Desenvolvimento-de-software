@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ebook - Hungriaxx</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #fff;
+    margin: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #38bdf8;
+}
+
+.card {
+    background: #1e293b;
+    margin: 15px 0;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background: #334155;
+    transform: scale(1.02);
+}
+
+.hidden {
+    display: none;
+}
+
+.content {
+    background: #020617;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background: #22c55e;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+.secret {
+    text-align: center;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📘 Guia Completo de Desenvolvimento</h1>
+<p style="text-align:center;">Por Hungriaxx</p>
+
+<!-- CAPÍTULO 1 -->
+<div class="card" onclick="toggle(1)">
+<h2>Capítulo 1 - O que é desenvolvimento?</h2>
+<div id="c1" class="content hidden">
+<p>Desenvolvimento de software é o processo de criar sistemas, aplicativos e soluções digitais usando código.</p>
+<p>Ele envolve várias etapas: planejamento, escrita do código, testes e manutenção.</p>
+<p>Hoje, praticamente tudo depende de software: bancos, redes sociais, jogos e empresas.</p>
+</div>
+</div>
+
+<!-- CAPÍTULO 2 -->
+<div class="card" onclick="toggle(2)">
+<h2>Capítulo 2 - Linguagens de Programação</h2>
+<div id="c2" class="content hidden">
+<p>As linguagens mais usadas são:</p>
+<ul>
+<li>Python → fácil para iniciantes</li>
+<li>JavaScript → usado em sites</li>
+<li>Java → sistemas grandes</li>
+<li>C# → jogos e aplicações</li>
+</ul>
+<p>Cada linguagem tem seu propósito, mas todas seguem lógica parecida.</p>
+</div>
+</div>
+
+<!-- CAPÍTULO 3 -->
+<div class="card" onclick="toggle(3)">
+<h2>Capítulo 3 - Lógica de Programação</h2>
+<div id="c3" class="content hidden">
+<p>A lógica é a base da programação.</p>
+<ul>
+<li>Variáveis → armazenam dados</li>
+<li>If → decisões</li>
+<li>Loops → repetição</li>
+<li>Funções → organizar código</li>
+</ul>
+<p>Sem lógica, você não consegue programar.</p>
+</div>
+</div>
+
+<!-- CAPÍTULO 4 -->
+<div class="card" onclick="toggle(4)">
+<h2>Capítulo 4 - Primeiro Código</h2>
+<div id="c4" class="content hidden">
+<pre>
+print("Olá, mundo!")
+</pre>
+<p>Esse é o primeiro código da maioria dos programadores.</p>
+<p>Ele serve para testar se tudo está funcionando.</p>
+</div>
+</div>
+
+<!-- CAPÍTULO 5 -->
+<div class="card" onclick="toggle(5)">
+<h2>Capítulo 5 - Como ganhar dinheiro</h2>
+<div id="c5" class="content hidden">
+<ul>
+<li>Freelancer</li>
+<li>Criar sites</li>
+<li>Desenvolver apps</li>
+<li>Vender sistemas</li>
+</ul>
+<p>Você pode começar com projetos simples e ir evoluindo.</p>
+</div>
+</div>
+
+<!-- CAPÍTULO 6 -->
+<div class="card" onclick="toggle(6)">
+<h2>Capítulo 6 - Erros comuns</h2>
+<div id="c6" class="content hidden">
+<ul>
+<li>Desistir rápido</li>
+<li>Não praticar</li>
+<li>Querer aprender tudo de uma vez</li>
+</ul>
+<p>Consistência é o que realmente gera resultado.</p>
+</div>
+</div>
+
+<!-- CAPÍTULO 7 -->
+<div class="card" onclick="toggle(7)">
+<h2>Capítulo 7 - Plano de 30 dias</h2>
+<div id="c7" class="content hidden">
+<p>Dia 1–10: lógica</p>
+<p>Dia 10–20: linguagem</p>
+<p>Dia 20–30: projeto real</p>
+<p>Seguindo isso, você já terá uma base forte.</p>
+</div>
+</div>
+
+<!-- CONTEÚDO SECRETO -->
+<div class="secret">
+<h2>🔐 Conteúdo secreto</h2>
+<button onclick="senha()">Desbloquear</button>
+<div id="segredo" class="content hidden">
+<p>O segredo do sucesso é consistência + prática diária.</p>
+<p>Quem pratica todo dia evolui muito mais rápido que os outros.</p>
+</div>
+</div>
+
+</div>
+
+<script>
+function toggle(num){
+    let el = document.getElementById("c" + num);
+    el.classList.toggle("hidden");
+}
+
+function senha(){
+    let s = prompt("Digite a senha:");
+
+    if(s === "1234"){
+        document.getElementById("segredo").classList.remove("hidden");
+    } else {
+        alert("Senha incorreta!");
+    }
+}
+</script>
+
+</body>
+</html>
